@@ -1,0 +1,152 @@
+/* ======================
+   GLOBAL RESET
+====================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fafafa;
+    color: #222;
+    padding-bottom: 70px;
+}
+
+/* ======================
+   HEADER
+====================== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 100;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    color: #ff4668;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* ======================
+   SEARCH BAR
+====================== */
+.searchbar {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 18px;
+    border-radius: 999px;
+    background: white;
+    border: 1px solid #ddd;
+    cursor: pointer;
+}
+
+.search {
+    color: #ff4668;
+}
+
+/* ======================
+   FILTER SECTION
+====================== */
+.filtersection {
+    display: flex;
+    justify-content: space-around;
+    padding: 18px 40px;
+}
+
+.filterbox {
+    text-align: center;
+    color: gray;
+    cursor: pointer;
+}
+
+.filterbox:hover {
+    color: black;
+}
+
+/* ======================
+   HOTEL GRID (ALIGNMENT FIX)
+====================== */
+.hotel-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 28px;
+    padding: 30px 40px;
+}
+
+/* ======================
+   HOTEL CARD (FORCE EQUAL HEIGHT)
+====================== */
+.hotel {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 420px;
+}
+
+/* ======================
+   IMAGE FIX (CRITICAL)
+====================== */
+.hotel img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+
+    /* prevents collapse / broken image layout */
+    background-color: #eaeaea;
+}
+
+/* ======================
+   TEXT FIX (ANCHOR SAFE)
+====================== */
+.hotel a {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 14px;
+}
+
+/* Non-link hotels */
+.hotel h3,
+.hotel p {
+    padding: 0 14px;
+}
+
+.hotel h3 {
+    font-size: 16px;
+    margin-top: 12px;
+}
+
+.hotel p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+/* ======================
+   FOOTER
+====================== */
+.footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: white;
+    padding: 12px;
+    text-align: center;
+    border-top: 1px solid #eee;
+    font-size: 13px;
+    color: #666;
+}
